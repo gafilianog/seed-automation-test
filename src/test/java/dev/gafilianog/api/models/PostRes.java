@@ -11,5 +11,5 @@ public record PostRes(
     String title,
     String body,
     int userId,
-    int id
+    Integer id
 ) {}

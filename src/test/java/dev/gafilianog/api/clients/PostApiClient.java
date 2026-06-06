@@ -36,7 +36,6 @@ public class PostApiClient {
         res.getBody().prettyPrint();
 
         ctx.setRawResponse(res);
-        ctx.setPostResponse(res.as(PostRes.class));
     }
 
     public void retrievePosts() {
@@ -68,11 +67,10 @@ public class PostApiClient {
             .contentType("application/json")
             .body(req)
             .when()
-            .put("/posts" + id);
+            .put("/posts/" + id);
 
         res.getBody().prettyPrint();
 
         ctx.setRawResponse(res);
-        ctx.setPostResponse(res.as(PostRes.class));
     }
 }

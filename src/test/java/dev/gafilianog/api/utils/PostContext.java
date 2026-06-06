@@ -24,9 +24,14 @@ public class PostContext {
 
     public void setRawResponse(Response rawResponse) {
         this.rawResponse = rawResponse;
+        this.postResponse = null;
     }
 
     public PostRes getPostResponse() {
+        // will introduce possibility of double deserialization on multi-thread / parallel exec
+        if (postResponse == null) {
+            postResponse = rawResponse.as(PostRes.class);
+        }
         return postResponse;
     }
 

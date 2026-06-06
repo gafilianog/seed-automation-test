@@ -17,12 +17,12 @@ import org.junit.runner.RunWith;
 @RunWith(Cucumber.class)
 @CucumberOptions(
     features = "src/test/resources/features/api",
-    glue = {"api.steps"},
+    glue = "dev.gafilianog.api.steps",
     plugin = {
         "pretty",
         "html:target/reports/api-report.html"
     },
-    tags = ""
+    tags = "@api"
 )
 public class ApiRunner {
 
