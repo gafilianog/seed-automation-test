@@ -67,6 +67,11 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.6.0-M1</version>
+                <configuration>
+                    <includes>
+                        <include>**/ApiRunner.java</include>
+                    </includes>
+                </configuration>
             </plugin>
         </plugins>
     </build>
