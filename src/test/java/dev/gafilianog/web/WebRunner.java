@@ -38,4 +38,4 @@ public class WebRunner {
   --remote-debugging-port=9333 \
   --user-data-dir="$HOME/IdeaProjects/chrome-dummy-profile"
  */
-// correspond to port in DriverManager.java
+// correspond to port in WebDriverManager.java

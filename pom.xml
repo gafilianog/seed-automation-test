@@ -102,6 +102,7 @@
                         <include>**/ApiRunner.java</include>
                         <include>**/WebRunner.java</include>
                         <include>**/AndroidRunner.java</include>
+                        <include>**/RegressionRunner.java</include>
                     </includes>
                 </configuration>
             </plugin>

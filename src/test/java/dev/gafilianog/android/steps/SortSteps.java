@@ -6,9 +6,8 @@ package dev.gafilianog.android.steps;
  * @project seed-automation-test
  */
 
-import dev.gafilianog.android.pages.LoginPage;
 import dev.gafilianog.android.pages.ProductListPage;
-import dev.gafilianog.android.utils.DriverManager;
+import dev.gafilianog.android.utils.AndroidDriverManager;
 import io.appium.java_client.android.AndroidDriver;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
@@ -28,7 +27,7 @@ public class SortSteps {
 
     @Before("@android")
     public void setUp() {
-        AndroidDriver driver = DriverManager.getDriver();
+        AndroidDriver driver = AndroidDriverManager.getDriver();
         productListPage = new ProductListPage(driver);
     }
 
@@ -74,6 +73,6 @@ public class SortSteps {
 
     @After("@android")
     public void tearDown() {
-        DriverManager.quitDriver();
+        AndroidDriverManager.quitDriver();
     }
 }

@@ -8,7 +8,7 @@ package dev.gafilianog.android.steps;
 
 import dev.gafilianog.android.pages.LoginPage;
 import dev.gafilianog.android.pages.ProductListPage;
-import dev.gafilianog.android.utils.DriverManager;
+import dev.gafilianog.android.utils.AndroidDriverManager;
 import io.appium.java_client.android.AndroidDriver;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
@@ -24,7 +24,7 @@ public class LoginSteps {
 
     @Before("@android")
     public void setUp() {
-        AndroidDriver driver = DriverManager.getDriver();
+        AndroidDriver driver = AndroidDriverManager.getDriver();
         loginPage = new LoginPage(driver);
         productListPage = new ProductListPage(driver);
     }
@@ -61,6 +61,6 @@ public class LoginSteps {
 
     @After("@android")
     public void tearDown() {
-        DriverManager.quitDriver();
+        AndroidDriverManager.quitDriver();
     }
 }

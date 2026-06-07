@@ -7,7 +7,7 @@ package dev.gafilianog.android.steps;
  */
 
 import dev.gafilianog.android.pages.*;
-import dev.gafilianog.android.utils.DriverManager;
+import dev.gafilianog.android.utils.AndroidDriverManager;
 import io.appium.java_client.android.AndroidDriver;
 import io.cucumber.java.Before;
 import io.cucumber.java.en.And;
@@ -27,7 +27,7 @@ public class CheckoutSteps {
 
     @Before("@android")
     public void setUp() {
-        AndroidDriver driver = DriverManager.getDriver();
+        AndroidDriver driver = AndroidDriverManager.getDriver();
         productListPage   = new ProductListPage(driver);
         productDetailPage = new ProductDetailPage(driver);
         cartPage          = new CartPage(driver);

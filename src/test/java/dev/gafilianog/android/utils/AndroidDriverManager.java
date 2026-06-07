@@ -15,7 +15,7 @@ import java.net.MalformedURLException;
 import java.net.URL;
 import java.time.Duration;
 
-public class DriverManager {
+public class AndroidDriverManager {
 
     private static AndroidDriver driver;
 
