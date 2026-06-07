@@ -11,10 +11,13 @@ import dev.gafilianog.utils.ConfigReader;
 import io.appium.java_client.android.AndroidDriver;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.PointerInput;
+import org.openqa.selenium.interactions.Sequence;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.util.List;
 
 public class BasePage {
 
@@ -65,5 +68,31 @@ public class BasePage {
 
     protected boolean isDisplayed(By locator) {
         return !driver.findElements(locator).isEmpty();
+    }
+
+    protected void scrollToBottom() {
+        scroll(0.8, 0.2);
+    }
+
+    protected void scrollToTop() {
+        scroll(0.2, 0.8);
+    }
+
+    private void scroll(double startRatio, double endRatio) {
+        int screenHeight = driver.manage().window().getSize().getHeight();
+        int screenWidth  = driver.manage().window().getSize().getWidth();
+
+        PointerInput finger = new PointerInput(PointerInput.Kind.TOUCH, "finger");
+        Sequence swipe = new Sequence(finger, 0)
+            .addAction(finger.createPointerMove(
+                Duration.ZERO, PointerInput.Origin.viewport(),
+                screenWidth / 2, (int)(screenHeight * startRatio)))
+            .addAction(finger.createPointerDown(PointerInput.MouseButton.LEFT.asArg()))
+            .addAction(finger.createPointerMove(
+                Duration.ofMillis(600), PointerInput.Origin.viewport(),
+                screenWidth / 2, (int)(screenHeight * endRatio)))
+            .addAction(finger.createPointerUp(PointerInput.MouseButton.LEFT.asArg()));
+
+        driver.perform(List.of(swipe));
     }
 }
