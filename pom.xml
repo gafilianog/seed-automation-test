@@ -14,6 +14,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <cucumber.version>7.34.3</cucumber.version>
         <selenium.version>4.41.0</selenium.version>
+        <appium.version>10.0.0</appium.version>
     </properties>
 
     <dependencies>
@@ -67,11 +68,26 @@
             <scope>test</scope>
         </dependency>
 
+<!--        Selenium-->
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
             <version>${selenium.version}</version>
             <scope>test</scope>
+        </dependency>
+
+<!--        Appium-->
+        <dependency>
+            <groupId>io.appium</groupId>
+            <artifactId>java-client</artifactId>
+            <version>${appium.version}</version>
+            <scope>test</scope>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.seleniumhq.selenium</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
     </dependencies>
 
@@ -85,6 +101,8 @@
                     <includes>
                         <include>**/ApiRunner.java</include>
                         <include>**/WebRunner.java</include>
+                        <include>**/AndroidRunner.java</include>
+                        <include>**/RegressionRunner.java</include>
                     </includes>
                 </configuration>
             </plugin>

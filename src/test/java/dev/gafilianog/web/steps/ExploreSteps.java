@@ -9,7 +9,7 @@ package dev.gafilianog.web.steps;
 import dev.gafilianog.web.pages.ExplorePage;
 import dev.gafilianog.web.pages.HomePage;
 import dev.gafilianog.web.pages.ProductPage;
-import dev.gafilianog.web.utils.DriverManager;
+import dev.gafilianog.web.utils.WebDriverManager;
 import io.cucumber.java.Before;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
@@ -26,7 +26,7 @@ public class ExploreSteps {
 
     @Before("@web")
     public void setUp() {
-        WebDriver driver = DriverManager.getDriver();
+        WebDriver driver = WebDriverManager.getDriver();
         homePage = new HomePage(driver);
         explorePage = new ExplorePage(driver);
         productPage = new ProductPage(driver);
