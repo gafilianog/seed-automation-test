@@ -31,11 +31,3 @@ public class WebRunner {
     @AfterClass
     public static void afterClass() throws Exception {}
 }
-
-//TODO: create note to setup logged in state:
-/*
-/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome \
-  --remote-debugging-port=9333 \
-  --user-data-dir="$HOME/IdeaProjects/chrome-dummy-profile"
- */
-// correspond to port in WebDriverManager.java

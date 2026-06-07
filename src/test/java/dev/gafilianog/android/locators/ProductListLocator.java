@@ -11,7 +11,6 @@ import org.openqa.selenium.By;
 
 public final class ProductListLocator {
 
-    // TODO: Understand again why need constructor for public final class
     private ProductListLocator() {}
 
     public static final By TXT_PAGE_TITLE = By.id("com.saucelabs.mydemoapp.android:id/productTV");

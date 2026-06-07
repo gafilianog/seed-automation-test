@@ -13,7 +13,6 @@ import org.junit.AfterClass;
 import org.junit.BeforeClass;
 import org.junit.runner.RunWith;
 
-//TODO: Check after complete if possible to upgrade to JUnit 5
 @RunWith(Cucumber.class)
 @CucumberOptions(
     features = "src/test/resources/features/api",
