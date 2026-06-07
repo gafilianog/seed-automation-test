@@ -9,6 +9,7 @@ package dev.gafilianog.api.clients;
 
 import dev.gafilianog.api.models.PostReq;
 import dev.gafilianog.api.models.PostRes;
+import dev.gafilianog.api.utils.ConfigReader;
 import dev.gafilianog.api.utils.PostContext;
 import io.restassured.response.Response;
 
@@ -18,7 +19,7 @@ import static io.restassured.RestAssured.given;
 
 public class PostApiClient {
 
-    private static final String BASE_URL = "https://jsonplaceholder.typicode.com/";
+    private static final String BASE_URL = ConfigReader.get("api.base.url");
     private final PostContext ctx;
 
     public PostApiClient(PostContext ctx) {
