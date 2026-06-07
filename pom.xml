@@ -14,7 +14,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <cucumber.version>7.34.3</cucumber.version>
         <selenium.version>4.41.0</selenium.version>
-        <appium.version>9.4.0</appium.version>
+        <appium.version>10.0.0</appium.version>
     </properties>
 
     <dependencies>
@@ -82,6 +82,12 @@
             <artifactId>java-client</artifactId>
             <version>${appium.version}</version>
             <scope>test</scope>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.seleniumhq.selenium</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
     </dependencies>
 

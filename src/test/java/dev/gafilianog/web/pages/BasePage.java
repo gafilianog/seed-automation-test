@@ -19,16 +19,16 @@ import java.time.Duration;
 public class BasePage {
 
     protected WebDriver driver;
-    protected long timeout;
     protected WebDriverWait wait;
     private final By pageIndicator;
 
     public BasePage(WebDriver driver, By pageIndicator) {
         this.driver = driver;
-        this.timeout = Long.parseLong(ConfigReader.get("web.timeout"));
         this.wait = new WebDriverWait(
             driver,
-            Duration.ofSeconds(timeout)
+            Duration.ofSeconds(
+                Long.parseLong(ConfigReader.get("web.timeout"))
+            )
         );
         this.pageIndicator = pageIndicator;
     }
