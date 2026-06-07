@@ -9,7 +9,6 @@ package dev.gafilianog.android.pages;
 
 import dev.gafilianog.android.locators.CheckoutLocator;
 import io.appium.java_client.android.AndroidDriver;
-import org.openqa.selenium.By;
 
 public class CheckoutPage extends BasePage {
 

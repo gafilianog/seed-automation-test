@@ -21,13 +21,6 @@ import org.junit.runner.RunWith;
         "pretty",
         "html:target/reports/android-report.html"
     },
-    tags = "@tes"
+    tags = "@android"
 )
-public class AndroidRunner {
-
-    @BeforeClass
-    public static void beforeTests() throws Exception {}
-
-    @AfterClass
-    public static void afterClass() throws Exception {}
-}
+public class AndroidRunner { }

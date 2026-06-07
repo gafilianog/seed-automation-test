@@ -24,13 +24,11 @@ import java.util.List;
 
 public class SortSteps {
 
-    private LoginPage loginPage;
     private ProductListPage productListPage;
 
     @Before("@android")
     public void setUp() {
         AndroidDriver driver = DriverManager.getDriver();
-        loginPage = new LoginPage(driver);
         productListPage = new ProductListPage(driver);
     }
 
