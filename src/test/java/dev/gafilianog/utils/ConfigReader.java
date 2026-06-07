@@ -1,4 +1,4 @@
-package dev.gafilianog.api.utils;
+package dev.gafilianog.utils;
 
 /*
  * @author Gafiliano Gapili
@@ -17,7 +17,7 @@ public class ConfigReader {
 
     static {
         // in case want to support different env. I know this only takehome test, but... well
-        // mvn test -Denv=test      # loads config-test.properties
+        // mvn test -Denv=test      # loads config-TEST.properties
         // mvn test                # defaults to test
         String env = System.getProperty("env", "test");
         String fileName = "config-" + env + ".properties";

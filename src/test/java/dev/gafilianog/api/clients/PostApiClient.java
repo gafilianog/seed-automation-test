@@ -9,7 +9,7 @@ package dev.gafilianog.api.clients;
 
 import dev.gafilianog.api.models.PostReq;
 import dev.gafilianog.api.models.PostRes;
-import dev.gafilianog.api.utils.ConfigReader;
+import dev.gafilianog.utils.ConfigReader;
 import dev.gafilianog.api.utils.PostContext;
 import io.restassured.response.Response;
 
