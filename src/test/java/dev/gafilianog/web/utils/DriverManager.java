@@ -36,6 +36,7 @@ public class DriverManager {
         return driver;
     }
 
+    // not used due to browser required to launch first in logged in state
     public static void quitDriver() {
         if (driver != null) {
             driver.quit();

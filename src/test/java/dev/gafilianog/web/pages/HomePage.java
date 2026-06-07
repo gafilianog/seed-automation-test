@@ -1,7 +1,6 @@
 package dev.gafilianog.web.pages;
 
 import dev.gafilianog.web.locators.HomeLocator;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
 public class HomePage extends BasePage {
