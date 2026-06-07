@@ -23,11 +23,4 @@ import org.junit.runner.RunWith;
     },
     tags = "@api"
 )
-public class ApiRunner {
-
-    @BeforeClass
-    public static void beforeTests() throws Exception {}
-
-    @AfterClass
-    public static void afterClass() throws Exception {}
-}
+public class ApiRunner { }
