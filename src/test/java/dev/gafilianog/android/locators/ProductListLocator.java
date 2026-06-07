@@ -23,4 +23,12 @@ public final class ProductListLocator {
     public static By CARD_PRODUCT_X(String product) {
         return By.xpath(String.format("//android.widget.TextView[@content-desc=\"Product Title\" and @text=\"%s\"]", product));
     }
+
+    public static final By PRODUCT_NAME_LIST = By.xpath("//android.widget.TextView[@resource-id=\"com.saucelabs.mydemoapp.android:id/titleTV\"]");
+    public static final By PRODUCT_PRICE_LIST = By.xpath("//android.widget.TextView[@resource-id=\"com.saucelabs.mydemoapp.android:id/priceTV\"]");
+
+    // Sort popup dialog
+    public static By OPTION_SORT_X(String sortOption) {
+        return By.xpath(String.format("//android.widget.TextView[@text=\"%s\"]", sortOption));
+    }
 }

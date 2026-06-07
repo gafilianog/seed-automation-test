@@ -21,7 +21,7 @@ import org.junit.runner.RunWith;
         "pretty",
         "html:target/reports/android-report.html"
     },
-    tags = "@LoginSuccess"
+    tags = "@tes"
 )
 public class AndroidRunner {
 

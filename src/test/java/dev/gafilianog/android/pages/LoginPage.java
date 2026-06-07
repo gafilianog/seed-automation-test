@@ -8,6 +8,7 @@ package dev.gafilianog.android.pages;
 
 
 import dev.gafilianog.android.locators.LoginLocator;
+import dev.gafilianog.utils.ConfigReader;
 import io.appium.java_client.android.AndroidDriver;
 import org.openqa.selenium.By;
 
@@ -17,6 +18,13 @@ public class LoginPage extends BasePage {
         super(
             driver,
             LoginLocator.BTN_LOGIN
+        );
+    }
+
+    public void doLogin() {
+        doLogin(
+            ConfigReader.get("android.app.default_username"),
+            ConfigReader.get("android.app.default_password")
         );
     }
 
