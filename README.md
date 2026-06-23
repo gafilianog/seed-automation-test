@@ -1,6 +1,6 @@
 # seed-automation-test
 
-Automation test project for Bibit QA Engineer Technical Test.
+Automation test project Technical Test.
 Covers API, Web, and Android automation using Java, Cucumber, JUnit 4, RestAssured, Selenium, and Appium.
 
 ---
@@ -196,7 +196,7 @@ Edit `config-dev.properties`:
 api.base.url=https://jsonplaceholder.typicode.com
 
 # Web
-web.base.url=https://app.bibit.id
+web.base.url=https://app.seed.id
 web.timeout=10
 browser=chrome
 
@@ -277,7 +277,7 @@ mvn test -Dtest=ApiTestRunner -Denv=prod
 
 ### Web Preconditions
 
-The Bibit web application uses OTP-based login which **cannot be automated**. A manually authenticated Chrome session is required before running web tests.
+The seed web application uses OTP-based login which **cannot be automated**. A manually authenticated Chrome session is required before running web tests.
 
 **Step 1 — Create dedicated Chrome test profile (first time only)**
 
@@ -328,9 +328,9 @@ http://localhost:9222/json
 
 You should see a JSON response confirming Chrome is ready.
 
-**Step 5 — Log in to Bibit (first time only)**
+**Step 5 — Log in to seed (first time only)**
 
-1. Navigate to `https://app.bibit.id` in the remote debugging Chrome window
+1. Navigate to `https://app.seed.id` in the remote debugging Chrome window
 2. Log in with your credentials and complete OTP verification
 3. Session is saved to `chrome-test-profile` and persists for future runs
 
@@ -402,7 +402,7 @@ All of the above must be completed before running the full regression suite:
 
 ```
 ✅ Chrome remote debugging session open  (port 9222)
-✅ Bibit web session active              (logged in via OTP)
+✅ seed web session active              (logged in via OTP)
 ✅ Appium server running                 (port 4723)
 ✅ Emulator running and visible in ADB
 ✅ APK installed on emulator
@@ -488,8 +488,8 @@ seed-automation-test/
 
 ## Known Limitations
 
-- **Web OTP Login** — Bibit uses OTP authentication requiring manual login before running web tests. See Web Preconditions above.
-- **Web Session Expiry** — Re-login via OTP required when Bibit session expires naturally.
+- **Web OTP Login** — seed uses OTP authentication requiring manual login before running web tests. See Web Preconditions above.
+- **Web Session Expiry** — Re-login via OTP required when seed session expires naturally.
 - **Android Emulator** — First boot may take 2-5 minutes.
 - **CDP Version Warning** — A warning about CDP version mismatch between Chrome and Selenium may appear but does not affect test execution.
 
